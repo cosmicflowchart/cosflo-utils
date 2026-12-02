@@ -20,11 +20,9 @@ def _():
 @app.cell
 def _():
     products = [
-        {"sku": "AC0118", "title": "Genderqueer", "subtitle": "Flower Pin", "price": 100, "quantity": 4},
-        {"sku": "AC0118", "title": "Genderqueer", "subtitle": "Flower Pin with\u00A0Pronouns", "price": 120, "quantity": 2},
-        {"sku": "AC0111", "title": "Rainbow", "subtitle": "Flower Pin", "price": 100, "quantity": 1},
-        {"sku": "AC0111", "title": "Rainbow", "subtitle": "Flower Pin with\u00A0Pronouns", "price": 120, "quantity": 1},
-        {"sku": "AC0113", "title": "Trans Pride", "subtitle": "Flower Pin with\u00A0Pronouns", "price": 120, "quantity": 1},
+        {"sku": "AC0111", "title": "Rainbow", "subtitle": "Flower Pin", "price": 100, "quantity": 3},
+        {"sku": "AC0113", "title": "Trans Pride", "subtitle": "Flower Pin", "price": 100, "quantity": 3},
+        {"sku": "AC0117", "title": "Lesbian Pride", "subtitle": "Flower Pin", "price": 100, "quantity": 3},
     ]
     return (products,)
 
